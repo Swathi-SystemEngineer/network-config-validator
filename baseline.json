@@ -1,0 +1,16 @@
+{
+  "management": {
+    "ssh_version": 2,
+    "telnet_enabled": false,
+    "management_vlan": 99
+  },
+  "services": {
+    "ntp_servers": ["10.20.0.20", "10.20.0.21"],
+    "dns_servers": ["10.20.0.10", "10.20.0.11"],
+    "logging_server": "10.20.0.30"
+  },
+  "snmp": {
+    "version": "3",
+    "public_community_enabled": false
+  }
+}

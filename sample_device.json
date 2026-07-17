@@ -1,0 +1,17 @@
+{
+  "hostname": "DEMO-SW-01",
+  "management": {
+    "ssh_version": 2,
+    "telnet_enabled": true,
+    "management_vlan": 1
+  },
+  "services": {
+    "ntp_servers": ["10.20.0.20"],
+    "dns_servers": ["10.20.0.10", "10.20.0.11"],
+    "logging_server": "10.20.0.31"
+  },
+  "snmp": {
+    "version": "2c",
+    "public_community_enabled": true
+  }
+}
